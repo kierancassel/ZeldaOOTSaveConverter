@@ -1,0 +1,12 @@
+# Ignore everything by default
+*
+
+# Allow python and markdown files
+!*.py
+!*.md
+
+# Allow .gitignore itself
+!.gitignore
+
+# Specifically ignore common OS junk
+.DS_Store
